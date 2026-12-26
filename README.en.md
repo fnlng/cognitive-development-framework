@@ -19,6 +19,7 @@ $$
 - **$\\mathfrak L_{\\mathrm{adm}}$ — Admissible Set of Learning Mechanisms**: The range of learning mechanisms considered in a study.
 - **$K$ — Initial Knowledge Package**: The knowledge and representations available to a cognitive system at the beginning of development. Its composition is not prescribed in advance; its boundaries should be defined according to the research objective and distinguished from $\\mathcal L$ and $\\tau$.
 - **$\\mathcal L$ — Learning Mechanism**: The mechanism through which a cognitive system processes environmental experience and forms and develops new cognitive structures.
+**Experimental record condition A (model architecture)**: Model architecture may be recorded as a separate implementation condition or comparison factor in a specific experiment. A is not an explicit variable in the current core formulation and must not be conflated with the learning mechanism L. If A and L change together, interpret the result as an effect of the combined configuration unless their individual contributions can be identified independently.
 - **$\\mathcal E$ — Environment**: The world in which a cognitive system is situated and interacts, together with the conditions under which experience is generated.
 - **$B$ — Resource Budget**: The resources available to the cognitive system during development.
 - **$\\tau$ — Trajectory Predicate**: The target capabilities, behavioral outcomes, and trajectory constraints that a development process is required to satisfy.
@@ -64,34 +65,34 @@ Here, $C^*$ is the infimum of initial-knowledge cost under the declared boundary
 
 This direction may help identify minimal foundational knowledge structures analogous to the axioms underlying a mathematical theory.
 
-### 2. Research on Learning Mechanisms $\\mathcal L$
+### 2. Research on Learning Mechanisms L
 
-Study how different learning mechanisms and cognitive architectures affect cognitive development.
-
-The boundaries of $\\mathcal L$ may vary with the research question. For example:
+Study how different learning mechanisms affect cognitive development. Comparisons should hold the initial knowledge package K, environment E, resource budget B, and architecture condition A fixed as far as possible. If other conditions change at the same time, report them explicitly rather than attributing the overall configuration difference to L.
 
 **A. Comparing Learning Algorithms**
 
-Hold an LLM's initial knowledge, parameters, and architecture fixed while changing only its learning algorithm.
+Hold initial knowledge, model parameters, and architecture conditions fixed while changing only the learning algorithm or update mechanism.
 
-Possible comparisons include different fine-tuning, reinforcement-learning, and autonomous-exploration mechanisms.
+Possible comparisons include different fine-tuning, reinforcement-learning, and autonomous-exploration mechanisms. Whether a process belongs to L should be determined by its role within the declared experimental boundary, not merely by the industry's label for a training stage.
 
-**B. Comparing Cognitive Architectures**
+**B. Combining Different Learning Methods**
 
-Fix the initial knowledge package $K$ and compare:
+Compare different combinations of in-context learning, external-memory access, tool use, and parameter updates. Specify which components are learning mechanisms and which are external resources or architectural implementation conditions.
+
+### 3. Research on Architecture Conditions A (Experimental Record)
+
+Model architecture A is an implementation condition or comparison factor in a specific experiment. A is not an explicit variable in the current core formulation and is not conceptually identical to the learning mechanism L. Whether and how A is studied depends on the research question.
+
+With the initial knowledge package K and learning mechanism L held fixed, possible architecture or system-configuration comparisons include:
 
 - A pure Transformer
 - Transformer + external memory
-- Transformer + planning module
+- Transformer + a planning module
 - Multi-agent collaborative architectures
 
-Study how different cognitive architectures develop under the same initial conditions.
+When comparing architecture conditions, control the environment, feedback, resource budget, and other key factors as far as possible. If A and L change together, interpret the result as an effect of the combined configuration rather than attributing it to L alone.
 
-**C. Combining Different Learning Methods**
-
-Compare different combinations of in-context learning, external memory, tool use, and parameter updates, and investigate whether they lead to better cognitive development.
-
-### 3. Research on the Environment $\\mathcal E$
+### 4. Research on the Environment $\\mathcal E$
 
 The environment determines not only what experience an agent can access, but may also influence which cognitive structures it can eventually develop.
 
@@ -108,7 +109,7 @@ Possible dimensions of study include:
 
 Even when two agents operate in the same environment, they may acquire different experiences because of differences in exploration strategies and learning mechanisms. It is therefore important to distinguish the environment itself from the experiences actually obtained during development.
 
-### 4. Research on Developmental Objectives and Trajectory Predicate $\\tau$
+### 5. Research on Developmental Objectives and Trajectory Predicate $\\tau$
 
 $\\tau$ defines what kind of development process satisfies a research objective. It can specify not only capabilities an agent should acquire, but also behaviors that must not occur during development.
 
@@ -132,7 +133,7 @@ Different application scenarios may use different trajectory constraints:
 
 Specific target capabilities, behavioral constraints, and audit methods should be determined by the research objective rather than prescribed in advance by the framework.
 
-### 5. Research on Development Efficiency $\\Phi$
+### 6. Research on Development Efficiency $\\Phi$
 
 **$\\Phi$ — Development Efficiency Functional**: A functional for evaluating the efficiency of a cognitive development process and its outcomes. It may incorporate multiple evaluation dimensions.
 
@@ -167,7 +168,7 @@ $$
 
 That is, given the initial knowledge, learning mechanism, environment, and budget, the target development is attainable under the experimental conditions.
 
-### 6. Research on Interactions Among Multiple Variables
+### 7. Research on Interactions Among Multiple Variables
 
 Cognitive development may depend not only on individual variables, but also on interactions among initial knowledge, learning mechanisms, the environment, resource budgets, and developmental objectives.
 
